@@ -1,0 +1,28 @@
+{
+  "name": "whatsapp-message-sender-api",
+  "version": "1.0.0",
+  "description": "WhatsApp Message Sender API using whatsapp-web.js - Zero-cost automation API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "api",
+    "automation",
+    "messaging",
+    "whatsapp-web"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "qrcode": "^1.5.3",
+    "whatsapp-web.js": "^1.23.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
